@@ -6,7 +6,7 @@ New-Item -ItemType Directory -Force -Path (Join-Path $dst 'images'), (Join-Path 
 Copy-Item (Join-Path $src 'smooth-scroll.js') (Join-Path $dst 'smooth-scroll.js') -Force
 Copy-Item (Join-Path $src 'vendor\lenis\*') (Join-Path $dst 'vendor\lenis') -Force
 
-foreach ($name in @('favicon.svg', 'paw-click.svg', 'paw-cursor.svg', 'paw-pointer.svg', 'paw-text.svg')) {
+foreach ($name in @('favicon.svg', 'paw-click.svg', 'paw-cursor.svg', 'paw-pointer.svg', 'paw-text.svg', 'tongtong.jpg', 'pasu.jpg', 'ususususuuss.png')) {
   Copy-Item (Join-Path $src "images\$name") (Join-Path $dst "images\$name") -Force
 }
 
@@ -16,7 +16,6 @@ $assets = [ordered]@{
   'images/cat-explosion.webp' = 'images/cat-explosion-opt.webp'
   'images/heart.gif'          = 'images/heart.webp'
   'images/menu-cat.jpg'       = 'images/menu-cat.webp'
-  'images/us.jpg'             = 'images/us.webp'
 }
 
 foreach ($file in (Get-ChildItem $src -File | Where-Object { $_.Extension -in '.html', '.css' })) {
