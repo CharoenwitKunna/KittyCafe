@@ -1,0 +1,34 @@
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Backups, temp and logs
+*.bak
+*.tmp
+*.orig
+*.rej
+*.log
+screenshots/_*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dependencies
+node_modules/
+
+# Local secrets
+.env
+.env.*
+*.key
+*.pem
