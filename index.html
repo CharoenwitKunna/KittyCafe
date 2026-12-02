@@ -144,7 +144,6 @@
       <section class="col-md-5">
         <h2 class="fw-bold section-title mb-3">The Cats</h2>
         <p class="mb-0">The cats are our favorite part of Tus Cafe. Watch the gold line above to see them race in from both sides.</p>
-        <button type="button" id="runCats" class="btn btn-outline-cream rounded-pill px-4 mt-3"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i> Run the cats</button>
       </section>
     </div>
 
@@ -246,18 +245,12 @@
 
       var catTrack = document.querySelector('.cat-track');
       var catRunner = catTrack.querySelector('.cat-runner');
-      var catTimer;
       window.runCafeCat = function () {
-        catTrack.scrollIntoView({ block: 'center', behavior: motion.matches ? 'instant' : 'smooth' });
-        catTrack.classList.add('cat-restart', 'cat-visible', 'cat-force');
+        catTrack.scrollIntoView({ block: 'center', behavior: 'instant' });
+        catTrack.classList.add('cat-restart', 'cat-visible');
         void catRunner.offsetWidth;
         catTrack.classList.remove('cat-restart');
-        window.clearTimeout(catTimer);
-        catTimer = window.setTimeout(function () { catTrack.classList.remove('cat-force'); }, 2600);
       };
-
-      var runBtn = document.getElementById('runCats');
-      if (runBtn) runBtn.addEventListener('click', window.runCafeCat);
 
       if ('IntersectionObserver' in window) {
         new IntersectionObserver(function (entries) {
