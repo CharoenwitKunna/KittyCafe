@@ -16,7 +16,7 @@ Desktop.ini
 *.orig
 *.rej
 *.log
-screenshots/_*
+screenshots/
 
 # Python caches and virtual environments
 __pycache__/
@@ -26,6 +26,8 @@ venv/
 
 # Dependencies
 node_modules/
+
+dist/images/us.webp
 
 # Local secrets
 .env
